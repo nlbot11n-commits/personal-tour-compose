@@ -2,16 +2,25 @@ name = "personal-tour-composer"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
-# Day 2:
-# Add your Cloudflare D1 database binding here.
+# Serve the website files from this project directory.
+[assets]
+directory = "./"
+binding = "ASSETS"
+
+# -------------------------------------------------------
+# DAY 2 — D1 DATABASE
+# Uncomment and fill these after creating the D1 database.
+# -------------------------------------------------------
 #
 # [[d1_databases]]
 # binding = "DB"
 # database_name = "personal-tour-composer"
 # database_id = "YOUR_DATABASE_ID"
 
-# Day 3:
-# Add your Cloudflare R2 bucket binding here.
+# -------------------------------------------------------
+# DAY 3 — R2 IMAGE STORAGE
+# Uncomment after creating the R2 bucket.
+# -------------------------------------------------------
 #
 # [[r2_buckets]]
 # binding = "IMAGES"
