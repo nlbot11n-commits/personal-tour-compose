@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b35">
+  <meta name="description" content="Personal Tour Composer">
+  <title>Tour Composer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <div class="brand">Tour Composer</div>
+      <div class="subtitle">Personal Tour Information</div>
+    </div>
+    <a class="header-link" href="admin.html">Dashboard</a>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">TOUR INFORMATION</p>
+      <h1 id="tourTitle">Your Tour Details</h1>
+      <p id="tourDescription">Your latest tour information will appear here.</p>
+    </section>
+
+    <section class="tour-card">
+      <div class="info-grid">
+        <div class="info-box">
+          <span>Destination</span>
+          <strong id="tourDestination">—</strong>
+        </div>
+        <div class="info-box">
+          <span>Date</span>
+          <strong id="tourDate">—</strong>
+        </div>
+        <div class="info-box">
+          <span>Price</span>
+          <strong id="tourPrice">—</strong>
+        </div>
+        <div class="info-box">
+          <span>Phone</span>
+          <strong id="tourPhone">—</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner-section">
+      <div class="section-heading">
+        <p class="eyebrow">CURRENT BANNER</p>
+        <h2>Tour Banner</h2>
+      </div>
+      <div id="publicBanner" class="public-banner empty-banner">
+        <div class="public-banner-content">
+          <strong id="publicBannerTitle">Your Tour</strong>
+          <span id="publicBannerDate">Set a date from the dashboard</span>
+          <span id="publicBannerPrice">Set a price from the dashboard</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Personal Tour Composer</footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b35">
+  <meta name="description" content="Personal Tour Composer Dashboard">
+  <title>Dashboard | Tour Composer</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="dashboard-header">
+    <div>
+      <div class="header-label">PERSONAL TOUR COMPOSER</div>
+      <h1>Dashboard</h1>
+    </div>
+    <a class="view-link" href="index.html">View Website</a>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="welcome-card">
+      <p class="eyebrow">CONTROL CENTER</p>
+      <h2>Welcome back 👋</h2>
+      <p>Manage your tour information and create reusable banners from one place.</p>
+    </section>
+
+    <section class="dashboard-section">
+      <div class="section-heading">
+        <p class="eyebrow">TOOLS</p>
+        <h2>Quick Actions</h2>
+      </div>
+
+      <div class="action-grid">
+        <button class="action-card" id="editTourButton">
+          <strong>Edit Tour</strong>
+          <span>Change date, price, phone and tour details.</span>
+        </button>
+
+        <button class="action-card" id="bannerButton">
+          <strong>Banner Composer</strong>
+          <span>Create a banner using your event information and photo.</span>
+        </button>
+
+        <button class="action-card" id="libraryButton">
+          <strong>Banner Library</strong>
+          <span>View and reuse previously created banners.</span>
+        </button>
+
+        <button class="action-card" id="settingsButton">
+          <strong>Settings</strong>
+          <span>Project and future account settings.</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="dashboard-section">
+      <div class="section-heading">
+        <p class="eyebrow">CURRENT DATA</p>
+        <h2>Current Information</h2>
+      </div>
+
+      <div class="info-card">
+        <div class="info-row"><span>Tour</span><strong id="dashboardTourTitle">—</strong></div>
+        <div class="info-row"><span>Destination</span><strong id="dashboardDestination">—</strong></div>
+        <div class="info-row"><span>Date</span><strong id="dashboardDate">—</strong></div>
+        <div class="info-row"><span>Price</span><strong id="dashboardPrice">—</strong></div>
+        <div class="info-row"><span>Phone</span><strong id="dashboardPhone">—</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dashboard-footer">Personal Tour Composer</footer>
+  <script src="admin.js"></script>
+</body>
+</html>

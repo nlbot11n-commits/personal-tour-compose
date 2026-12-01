@@ -1,0 +1,18 @@
+name = "personal-tour-composer"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Day 2:
+# Add your Cloudflare D1 database binding here.
+#
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "personal-tour-composer"
+# database_id = "YOUR_DATABASE_ID"
+
+# Day 3:
+# Add your Cloudflare R2 bucket binding here.
+#
+# [[r2_buckets]]
+# binding = "IMAGES"
+# bucket_name = "personal-tour-composer-images"
